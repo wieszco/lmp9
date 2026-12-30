@@ -1,6 +1,6 @@
 #include "gauss.h"
 #include <math.h>
-
+#include <stddef.h>
 int eliminate(Matrix *mat, Matrix *b)
 {
     if (mat == NULL || b == NULL)
