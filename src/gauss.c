@@ -1,9 +1,13 @@
 #include "gauss.h"
 #include <math.h>
 #include <stddef.h>
+
 int eliminate(Matrix *mat, Matrix *b)
 {
     if (mat == NULL || b == NULL)
+        return 1;
+
+    if (mat->r != mat->c || b->r != mat->r || b->c != 1)
         return 1;
 
     int n = mat->r;
