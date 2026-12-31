@@ -38,7 +38,9 @@ int eliminate(Matrix *mat, Matrix *b)
         for (int i = k + 1; i < n; i++) {
             double m = mat->data[i][k] / mat->data[k][k];
 
-            for (int j = k; j < n; j++) {
+            mat->data[i][k] = 0;
+
+            for (int j = k + 1; j < n; j++) {
                 mat->data[i][j] -= m * mat->data[k][j];
             }
 
